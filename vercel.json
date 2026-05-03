@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/magic-ws",
+      "destination": "http://134.122.70.46:8433/magic-ws"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "http://134.122.70.46:8053/$1"
+    }
+  ]
+}
